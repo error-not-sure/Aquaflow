@@ -1,0 +1,8 @@
+{
+  "appId": "com.aquaflow.app",
+  "appName": "Aquaflow",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
